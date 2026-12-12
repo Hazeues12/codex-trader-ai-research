@@ -1,0 +1,6 @@
+[
+  {"event":"demo-a","revision":"v1","issued_at":"2026-01-01T11:00:00Z","closes_at":"2026-01-01T12:00:00Z","probability":0.7,"baseline":0.6},
+  {"event":"demo-b","revision":"v1","issued_at":"2026-01-01T11:00:00Z","closes_at":"2026-01-01T12:00:00Z","probability":0.4,"baseline":0.35},
+  {"event":"demo-c","revision":"v1","issued_at":"2026-01-01T12:00:00Z","closes_at":"2026-01-01T12:00:00Z","probability":0.9},
+  {"event":"demo-d","revision":"v1","issued_at":"2026-01-01T11:00:00Z","closes_at":"2026-01-01T12:00:00Z","probability":0.8}
+]
