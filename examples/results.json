@@ -1,0 +1,6 @@
+[
+  {"event":"demo-a","revision":"v1","settled_at":"2026-01-01T13:00:00Z","status":"final","outcome":1},
+  {"event":"demo-b","revision":"v1","settled_at":"2026-01-01T13:00:00Z","status":"final","outcome":0},
+  {"event":"demo-c","revision":"v1","settled_at":"2026-01-01T13:00:00Z","status":"final","outcome":1},
+  {"event":"demo-d","revision":"v1","settled_at":"2026-01-01T13:00:00Z","status":"pending"}
+]
